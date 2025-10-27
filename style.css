@@ -1,0 +1,43 @@
+.top-right {
+  position: absolute;
+  top: 2%;
+  right: 2%;
+  display: flex;
+  flex-direction: column; 
+  gap: 10px;     
+  }         
+
+.top-right a {
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+}     
+
+input[type="text"] {
+  width: 300px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+}
+
+body {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;           
+  margin: 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; 
+}
+
+input[type="submit"], button{
+  width: auto;
+  padding: 10px 20px;
+  align-self: center;
+  color: white;
+  background-color: #4285F4;
+}
